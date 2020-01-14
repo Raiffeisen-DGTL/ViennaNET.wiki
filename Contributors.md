@@ -1,5 +1,7 @@
 Разработчики, участвовавшие в создании данного проекта:
-(в алфавитном порядке)
 
-|Дмитрий Атинк|@DAtink|
-|Константин Густов|konst.gustov@gmail.com|
+
+[Дмитрий Атинк](https://github.com/DAtink)
+
+[Константин Густов](mailto:konst.gustov@gmail.com?subject=[GitHub]%20Company.Framework)
+
