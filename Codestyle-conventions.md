@@ -107,7 +107,7 @@
 
 Например, перечисление
 
-'''cs
+```cs
 **enum** MoveDirection
 {
     Up,
@@ -115,7 +115,7 @@
     Left,
     Right
 }
-'''
+```
 
 следует разместить в файле MoveDirection.cs
 
