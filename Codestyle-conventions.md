@@ -191,12 +191,12 @@ _**Resharper** позволяет переформатировать выдел�
   ...
   PropertyInfo pinfo = type.GetProperty(
     "Table",
-    BindingFlags.**Public** | BindingFlags.**Static**,
-    **default,**
+    BindingFlags.Public | BindingFlags.Static,
+    default,
     typeof(DataTable),
-    **default,**
-    **default**
-    );
+    default,
+    default);
+
   ...
 ```
 
