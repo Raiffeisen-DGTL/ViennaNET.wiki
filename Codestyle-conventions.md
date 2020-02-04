@@ -209,89 +209,61 @@ _**Resharper** позволяет переформатировать выдел�
 *   Хорошей практикой для повышения читаемости кода считается использование пустых строк для отделения шагов внутри тела метода (с одновременным комментированием этих шагов). Если шаги разрастаются – их удобно выделять в отдельный приватный метод.
 
 Пример хорошего оформления:
+```cs
+        private string _someProperty;
 
-        **public** **string** SomeProperty
-
+        public string SomeProperty
         {
-
-            **get** { **return** \_someProperty;
-
+            get { return _someProperty;
         }
 
-        **private** **string** \_someProperty;
-
-  
-
-        **public** **void** DoSomethingWork(Work workToBeDone)
-
+        public void DoSomethingWork(Work workToBeDone)
         {
+            // Проверки корректности аргументов_
+            if (workToBeDone == null)
+                throw new ArgumentNullException("workToBeDone");
 
-            _// Проверки корректности аргументов_
-
-            **if** (workToBeDone == **null**)
-
-                **throw** [new](http://www.google.com/search?q=new+msdn.microsoft.com) ArgumentNullException("workToBeDone");
-
-            _// Пытаемся найти сотрудника, который должен выполнить работу..._
-
+            // Пытаемся найти сотрудника, который должен выполнить работу...
             Employee emp = FindEmployee(workToBeDone.WorkKind);
-
-            **if** (emp == **null**)
-
+            if (emp == null)
             {
-
-                _// Сотрудник не найден => работу выполнить не можем_
-
+                // Сотрудник не найден => работу выполнить не можем_
                 workToBeDone.Suspend();
-
             }
-
-            **else**
-
+            else
             {
-
-                _// Выполняем работу при помощи найденного сотрудника_
-
+                // Выполняем работу при помощи найденного сотрудника
                 emp.DoWork(workToBeDone);
-
             }
-
         }
+```
 
 **Расположение инструкций**
 ---------------------------
 
 Все инструкции следует располагать на отдельных строках. Допустимые исключения — _простые_ **get** и **set** блоки свойств:
 
+```cs
     ...
-
-    **public** Color ForegroundColor
-
+    public Color ForegroundColor
     {
-
-        **get** { **return** \_foregroundColor; }
-
-        **set** { \_foregroundColor = **value**; }
-
+        get { return _foregroundColor; }
+        set { _foregroundColor = value; }
     }
-
     ...
+```
 
 А еще лучше делать так:
 
+```cs
     ...
-
-    **public** Color ForegroundColor
-
+    public Color ForegroundColor
     {
-
-        **get** => **return** \_foregroundColor;
-
-        **set** => \_foregroundColor = **value**;
-
+        get => return _foregroundColor;
+        set => _foregroundColor = value;
     }
-
     ...
+```
 
 **Использование пробелов в инструкциях**
 ----------------------------------------
@@ -307,19 +279,20 @@ _**Resharper** позволяет переформатировать выдел�
 *   Пробел _не ставится_ после ключевого слова **typeof**.
 *   Пробел _не ставится_ после закрывающей круглой скобки при приведении типа.
 
-   **string** s = (**string**)obj;
+```cs
+  string s = (string)obj;
+```
 
 *   Пробел _не ставится_ после открывающей скобки.
 
 Пример правильного форматирования:
 
-    **for** (**int** i = 0; i < arr.Length; i++)
-
-    {
-
-        ProcessElement(arr\[i\], (arr.Length - i - 1) / 2);
-
-    }
+```cs
+  for (int i = 0; i < arr.Length; i++)
+  {
+    ProcessElement(arr[i], (arr.Length - i - 1) / 2);
+  }
+```
 
 **Комментарии**
 ===============
