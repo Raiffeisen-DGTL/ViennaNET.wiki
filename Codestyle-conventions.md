@@ -107,19 +107,15 @@
 
 Например, перечисление
 
+'''cs
 **enum** MoveDirection
-
 {
-
     Up,
-
     Down,
-
     Left,
-
     Right
-
 }
+'''
 
 следует разместить в файле MoveDirection.cs
 
