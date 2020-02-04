@@ -108,7 +108,7 @@
 Например, перечисление
 
 ```cs
-**enum** MoveDirection
+enum MoveDirection
 {
     Up,
     Down,
