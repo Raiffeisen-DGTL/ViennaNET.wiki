@@ -179,38 +179,26 @@ _**Resharper** позволяет переформатировать выдел�
 *   Запятая остается в строке перед переносом.
 
 *   Для методов с большим количеством параметров может применяться форматирование вида "строка на параметр", при этом полезно при передаче параметров со значением по умолчанию передавать **default** _(для использования необходима версия C# не ниже 7.1)_:
+```cs
+  ...
+  server.SomeMethod(someParameter, someParameter, someParameter, someParameter,
+  anotherParameter, yetAnotherParameter);
 
-                ...
+  ...
+  server.SomeMethod(someParameter, someParameter, someParameter, someParameter,
+  anotherParameter, yetAnotherParameter);
 
-                server.SomeMethod(someParameter, someParameter, someParameter, someParameter,
-
-                    anotherParameter, yetAnotherParameter);
-
-                ...
-
-                server.SomeMethod(someParameter, someParameter, someParameter, someParameter,
-
-                                              anotherParameter, yetAnotherParameter);
-
-                ...
-
-                PropertyInfo pinfo = type.GetProperty(
-
-                    "Table",
-
-                    BindingFlags.**Public** | BindingFlags.**Static**,
-
-                    **_default_**
-
-                    typeof(DataTable),
-
-                    **_default,_**
-
-                    **_default_**
-
-                );
-
-                ...
+  ...
+  PropertyInfo pinfo = type.GetProperty(
+    "Table",
+    BindingFlags.**Public** | BindingFlags.**Static**,
+    **default,**
+    typeof(DataTable),
+    **default,**
+    **default**
+    );
+  ...
+```
 
 **Использование пустых строк**
 ------------------------------
