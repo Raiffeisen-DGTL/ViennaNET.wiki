@@ -19,5 +19,6 @@ The framework has been developed since 2012 by several generations of engineers,
 * SHAKIROV Vladislav
 * SHEVCHENKO Artem
 * TYULENEV Nikolay
+* ZARUBIN Dmitry
 
 
