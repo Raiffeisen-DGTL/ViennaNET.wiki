@@ -1,4 +1,4 @@
-The framework has been developed since 2012 by several generations of engineers, as an internal corporate project. After the necessary obfuscation, information about the people involved in creating this framework was erased. Therefore, the following is a list of realy all contributors, in alphabetical order, who participated in the creation and development of ViennaNET, but who did not get on the list of GitHub [contributors](https://github.com/Raiffeisen-DGTL/ViennaNET/graphs/contributors):
+The framework has been developed since 2012 by several generations of engineers, as an internal corporate project. After the necessary obfuscation, information about the people involved in creating this framework was erased. Therefore, the following is a list of realy all contributors, in alphabetical order, who participated in the creation and development of ViennaNET, but who did not get on the list of [GitHub contributors](https://github.com/Raiffeisen-DGTL/ViennaNET/graphs/contributors):
 
 * ARAPOV Dmitry
 * [ATINK Dmitry](https://github.com/DAtink)
