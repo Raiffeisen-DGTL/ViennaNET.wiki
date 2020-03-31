@@ -7,7 +7,7 @@ The framework has been developed since 2012 by several generations of engineers,
 * ERMOLAEV Vyacheslav
 * [GUSTOV Konstantin](mailto:konst.gustov@gmail.com?subject=[GitHub]%20Company.Framework)
 * KONNOV Stanislav
-* KOROLKOV Aleksey
+* [KOROLKOV Aleksey](https://github.com/aleximos)
 * [KUYANOV Dmitry](https://github.com/dkuyanov)
 * [OGORODNIKOV Sergey](https://github.com/sergeyo)
 * ORISHAK Vladislav
