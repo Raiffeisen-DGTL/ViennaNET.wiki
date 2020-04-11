@@ -2,7 +2,6 @@ The framework has been developed since 2012 by several generations of engineers,
 
 * ARAPOV Dmitry
 * [ATINK Dmitry](https://github.com/DAtink)
-* BAGDASARYAN Khachatur
 * [DEGTYAREV Aleksey](https://github.com/degteroff)
 * ERMOLAEV Vyacheslav
 * [GUSTOV Konstantin](mailto:konst.gustov@gmail.com?subject=[GitHub]%20ViennaNET)
