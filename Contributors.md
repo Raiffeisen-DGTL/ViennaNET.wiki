@@ -14,7 +14,6 @@ The framework has been developed since 2012 by several generations of engineers,
 * [PERESADA Oleg](https://github.com/oleg-peresada)
 * [PROSIN Roman](https://github.com/RomanProsin)
 * [PRUDNIKOV Sergey](https://github.com/prudnikovsg)
-* RYABOV Timofey
 * SHAKIROV Vladislav
 * [SHEVCHENKO Artem](https://github.com/Terti-te)
 * [TYULENEV Nikolay](mailto:ntyulenev@gmail.com?subject=[GitHub]%20ViennaNET)
