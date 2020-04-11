@@ -17,7 +17,7 @@ The framework has been developed since 2012 by several generations of engineers,
 * [PRUDNIKOV Sergey](https://github.com/prudnikovsg)
 * RYABOV Timofey
 * SHAKIROV Vladislav
-* SHEVCHENKO Artem
+* [SHEVCHENKO Artem](https://github.com/Terti-te)
 * [TYULENEV Nikolay](mailto:ntyulenev@gmail.com?subject=[GitHub]%20ViennaNET)
 * [ZARUBIN Dmitry](https://www.linkedin.com/in/dmitry-zarubin-94605553)
 
