@@ -9,7 +9,7 @@ The framework has been developed since 2012 by several generations of engineers,
 * [KOROLKOV Aleksey](https://github.com/aleximos)
 * [KUYANOV Dmitry](https://github.com/dkuyanov)
 * [OGORODNIKOV Sergey](https://github.com/sergeyo)
-* ORISHAK Vladislav
+* [ORISHAK Vladislav](mailto:gorrka84@gmail.com?subject=[GitHub]%20ViennaNET)
 * [ORLOV Yury](https://github.com/Justice01)
 * [PERESADA Oleg](https://github.com/oleg-peresada)
 * [PROSIN Roman](https://github.com/RomanProsin)
