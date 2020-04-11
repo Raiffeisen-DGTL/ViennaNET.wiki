@@ -5,7 +5,7 @@ The framework has been developed since 2012 by several generations of engineers,
 * BAGDASARYAN Khachatur
 * [DEGTYAREV Aleksey](https://github.com/degteroff)
 * ERMOLAEV Vyacheslav
-* [GUSTOV Konstantin](mailto:konst.gustov@gmail.com?subject=[GitHub]%20Company.Framework)
+* [GUSTOV Konstantin](mailto:konst.gustov@gmail.com?subject=[GitHub]%20ViennaNET)
 * KONNOV Stanislav
 * [KOROLKOV Aleksey](https://github.com/aleximos)
 * [KUYANOV Dmitry](https://github.com/dkuyanov)
@@ -18,7 +18,7 @@ The framework has been developed since 2012 by several generations of engineers,
 * RYABOV Timofey
 * SHAKIROV Vladislav
 * SHEVCHENKO Artem
-* TYULENEV Nikolay
+* [TYULENEV Nikolay](mailto:ntyulenev@gmail.com?subject=[GitHub]%20ViennaNET)
 * [ZARUBIN Dmitry](https://www.linkedin.com/in/dmitry-zarubin-94605553)
 
 
