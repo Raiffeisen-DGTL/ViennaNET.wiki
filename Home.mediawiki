@@ -2,4 +2,4 @@
 
 [[Codestyle conventions]]
 
-[[Video matherials]]
+[[Video materials]]
