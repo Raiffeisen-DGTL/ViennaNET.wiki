@@ -1,1 +1,1 @@
-[![Everything Is AWESOME](https://img.youtube.com/vi/KON42vzlMvo/0.jpg)](https://www.youtube.com/watch?v=KON42vzlMvo "Everything Is AWESOME")
+[![](https://img.youtube.com/vi/KON42vzlMvo/0.jpg)](https://www.youtube.com/watch?v=KON42vzlMvo "")
