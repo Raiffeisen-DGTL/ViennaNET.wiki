@@ -1,4 +1,4 @@
-[![](https://img.youtube.com/vi/j9TuHOpbERo/hddefault.jpg)](https://www.youtube.com/watch?v=j9TuHOpbERo "")
+[![](https://img.youtube.com/vi/j9TuHOpbERo/sddefault.jpg)](https://www.youtube.com/watch?v=j9TuHOpbERo "")
 
 [![](https://img.youtube.com/vi/JqqHbrzJLi4/0.jpg)](https://www.youtube.com/watch?v=JqqHbrzJLi4 "")
 
