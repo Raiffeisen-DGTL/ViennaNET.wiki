@@ -4,6 +4,7 @@ The framework has been developed since 2012 by several generations of engineers,
 * [ATINK Dmitry](https://github.com/DAtink)
 * [DEGTYAREV Aleksey](https://github.com/degteroff)
 * ERMOLAEV Vyacheslav
+* [GULAY Boris](https://github.com/BoresXP)
 * [GUSTOV Konstantin](mailto:konst.gustov@gmail.com?subject=[GitHub]%20ViennaNET)
 * [KONNOV Stanislav](mailto:nfertis@yandex.ru?subject=ViennaNET )
 * [KOROLKOV Aleksey](https://github.com/aleximos)
@@ -14,6 +15,8 @@ The framework has been developed since 2012 by several generations of engineers,
 * [PERESADA Oleg](https://github.com/oleg-peresada)
 * [PROSIN Roman](https://github.com/RomanProsin)
 * [PRUDNIKOV Sergey](https://github.com/prudnikovsg)
+* RYABOV Timofey
+* SAYFUTDINOV Igor
 * [SHAKIROV Vladislav](https://github.com/TipTronik)
 * [SHEVCHENKO Artem](https://github.com/Terti-te)
 * [TYULENEV Nikolay](mailto:ntyulenev@gmail.com?subject=[GitHub]%20ViennaNET)
