@@ -1,3 +1,6 @@
+## ViennaNET - open source набор библиотек от Raiffeisenbank:
+[![](https://img.youtube.com/vi/kFwS9A_N7pY/sddefault.jpg)](https://www.youtube.com/watch?v=kFwS9A_N7pY"")
+
 ## Практика построения сервисов на основе ViennaNET:
 [![](https://img.youtube.com/vi/MHgwdFU9Xvc/sddefault.jpg)](https://www.youtube.com/watch?v=MHgwdFU9Xvc"")
 
