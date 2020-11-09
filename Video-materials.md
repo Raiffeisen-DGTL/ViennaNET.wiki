@@ -1,11 +1,11 @@
 ## ViennaNET - open source набор библиотек от Raiffeisenbank:
 [![](https://img.youtube.com/vi/kFwS9A_N7pY/0.jpg)](https://www.youtube.com/watch?v=kFwS9A_N7pY"")
 
+## Как вырастить open source в банке:
+[![](https://img.youtube.com/vi/LgtMvDMr4R0/sddefault.jpg)](https://www.youtube.com/watch?v=LgtMvDMr4R0"")
+
 ## Практика построения сервисов на основе ViennaNET:
 [![](https://img.youtube.com/vi/MHgwdFU9Xvc/sddefault.jpg)](https://www.youtube.com/watch?v=MHgwdFU9Xvc"")
-
-## Как вырастить open source в банке:
-[![](https://img.youtube.com/vi/_mKyZDS9v4k/sddefault.jpg)](https://www.youtube.com/watch?v=_mKyZDS9v4k"")
 
 ## Круглый стол "Поговорим о микросервисах и DDD":
 [![](https://img.youtube.com/vi/j9TuHOpbERo/sddefault.jpg)](https://www.youtube.com/watch?v=j9TuHOpbERo "")
