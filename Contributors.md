@@ -1,6 +1,6 @@
 The framework has been developed since 2012 by several generations of engineers, as an internal corporate project. After the necessary obfuscation, information about the people involved in creating this framework was erased. Therefore, the following is a list of realy all contributors, in alphabetical order, who participated in the creation and development of ViennaNET, but who did not get on the list of [GitHub contributors](https://github.com/Raiffeisen-DGTL/ViennaNET/graphs/contributors):
 
-* [ABLYAZOV Kirill](Kirill.ABLYAZOV@raiffeisen.ru)
+* [ABLYAZOV Kirill](Kirill.ABLYAZOV@raiffeisen.ru?subject=[GitHub]%20ViennaNET)
 * ARAPOV Dmitry
 * [ATINK Dmitry](https://github.com/DAtink)
 * [BATOV Nikolay](https://github.com/stilettk)
@@ -23,7 +23,7 @@ The framework has been developed since 2012 by several generations of engineers,
 * SAYFUTDINOV Igor
 * [SHAKIROV Vladislav](https://github.com/TipTronik)
 * [SHEVCHENKO Artem](https://github.com/Terti-te)
-* SHILOV Andrey
+* [SHILOV Andrey](https://github.com/shilovaa)
 * [TYULENEV Nikolay](mailto:ntyulenev@gmail.com?subject=[GitHub]%20ViennaNET)
 * [ZARUBIN Dmitry](https://www.linkedin.com/in/dmitry-zarubin-94605553)
 
