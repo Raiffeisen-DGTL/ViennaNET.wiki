@@ -6,7 +6,7 @@ The framework has been developed since 2012 by several generations of engineers,
 * [BATOV Nikolay](https://github.com/stilettk)
 * [DEGTYAREV Aleksey](https://github.com/degteroff)
 * ERMOLAEV Vyacheslav
-* GNEEV Roland
+* [GNEEV Roland](https://github.com/R0nd)
 * [GULAY Boris](https://github.com/BoresXP)
 * [GUSTOV Konstantin](mailto:konst.gustov@gmail.com?subject=[GitHub]%20ViennaNET)
 * [KONNOV Stanislav](mailto:nfertis@yandex.ru?subject=ViennaNET )
